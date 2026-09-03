@@ -51,3 +51,12 @@ Included in this repository are raw kernel source files extracted from `kernel/o
 - [`qcom-cpufreq-hw.c`](./qcom-cpufreq-hw.c): Qualcomm EPSS hardware cpufreq driver initializing hardware LUTs.
 - [`freq_table.c`](./freq_table.c): Linux cpufreq frequency table validator & sysfs exporter (`scaling_available_frequencies_show`).
 - [`cpufreq.c`](./cpufreq.c): Core Linux kernel CPU frequency scaling subsystem.
+
+---
+
+## 5. Empirical Power & Efficiency Research (`freqbench`)
+
+For detailed empirical benchmark data, CoreMarks/mJ curves, energy measurements, and sweet spots measured using kdrag0n's `freqbench` on SM8250, see:
+
+👉 **[`SWEET_SPOT_RESEARCH.md`](./SWEET_SPOT_RESEARCH.md)**: Full breakdown of peak battery efficiency points, performance/battery trade-offs, voltage cliffs, and PowerHAL tuning rules.
+
